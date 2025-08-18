@@ -29,11 +29,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/asd/class.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/asd/class.dlc \
     vendor/oneplus/aston/proprietary/odm/etc/camera/asd/detect.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/asd/detect.dlc \
     vendor/oneplus/aston/proprietary/odm/etc/camera/ashdr/ncf_pack.ncf:$(TARGET_COPY_OUT_ODM)/etc/camera/ashdr/ncf_pack.ncf \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/awb_parameter_default.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/awb_parameter_default.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/awb_parameter_imx355_sunny.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/awb_parameter_imx355_sunny.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/awb_parameter_qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/awb_parameter_qtech_imx890.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/awb_parameter_shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/awb_parameter_shine_ov02b.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/awb_parameter_sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/awb_parameter_sunny_s5k3p9.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/camera_engmode.xml \
     vendor/oneplus/aston/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
     vendor/oneplus/aston/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
@@ -43,14 +38,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/cfr_bin/CFR_imx581.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_imx581.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/cfr_bin/CFR_imx709.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_imx709.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/cfr_bin/CFR_imx890.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_imx890.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.sensormodule.qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.sensormodule.qtech_imx890.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.sensormodule.shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.sensormodule.shine_ov02b.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.sensormodule.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.sensormodule.sunny_imx355.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.sensormodule.sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.sensormodule.sunny_s5k3p9.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.tuned.imx355_sunny.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.tuned.imx355_sunny.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.tuned.qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.tuned.qtech_imx890.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.tuned.shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.tuned.shine_ov02b.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/com.qti.tuned.sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/com.qti.tuned.sunny_s5k3p9.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/config/camera_third_party_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_third_party_feature_config.protobuf \
     vendor/oneplus/aston/proprietary/odm/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_config \
     vendor/oneplus/aston/proprietary/odm/etc/camera/config/camera_unit_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_feature_config.protobuf \
@@ -229,10 +216,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/fb_model/whiteToneLut.png:$(TARGET_COPY_OUT_ODM)/etc/camera/fb_model/whiteToneLut.png \
     vendor/oneplus/aston/proprietary/odm/etc/camera/fdc_cl.cache:$(TARGET_COPY_OUT_ODM)/etc/camera/fdc_cl.cache \
     vendor/oneplus/aston/proprietary/odm/etc/camera/fdc_lite_cl.cache:$(TARGET_COPY_OUT_ODM)/etc/camera/fdc_lite_cl.cache \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/fdconfigpreview.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/fdconfigpreviewlite.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/fdconfigvideo.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/fdconfigvideolite.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/filters_lut/B1VLf4peM:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/B1VLf4peM \
     vendor/oneplus/aston/proprietary/odm/etc/camera/filters_lut/B1aMqioxf:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/B1aMqioxf \
     vendor/oneplus/aston/proprietary/odm/etc/camera/filters_lut/B1nmcmWbG:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/B1nmcmWbG \
@@ -407,13 +390,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/gesture/tt_hand_gesture_v11.1.model:$(TARGET_COPY_OUT_ODM)/etc/camera/gesture/tt_hand_gesture_v11.1.model \
     vendor/oneplus/aston/proprietary/odm/etc/camera/gesture/tt_hand_kp_v6.0.model:$(TARGET_COPY_OUT_ODM)/etc/camera/gesture/tt_hand_kp_v6.0.model \
     vendor/oneplus/aston/proprietary/odm/etc/camera/gesture/tt_hand_lr_v3.0.model:$(TARGET_COPY_OUT_ODM)/etc/camera/gesture/tt_hand_lr_v3.0.model \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libaecCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libaecCustomParam_Cam0.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libaecCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libaecCustomParam_Cam1.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libaecCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libaecCustomParam_Cam2.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libaecCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libaecCustomParam_Cam3.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libafCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libafCustomParam_Cam0.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/libiceainr_model.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/libiceainr_model.dlc \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/libpdCustomParam_Cam0.bin \
+    vendor/oneplus/aston/proprietary/odm/etc/camera/license_release_fdc.lic:$(TARGET_COPY_OUT_ODM)/etc/camera/license_release_fdc.lic \
     vendor/oneplus/aston/proprietary/odm/etc/camera/media_profiles.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/media_profiles.xml \
     vendor/oneplus/aston/proprietary/odm/etc/camera/meishe_lut/ByYo3If:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/ByYo3If \
     vendor/oneplus/aston/proprietary/odm/etc/camera/meishe_lut/Cold.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/Cold.cube.rgb.bin \
@@ -483,6 +461,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/meishe_lut/vivid-lut.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/vivid-lut.cube.rgb.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/meishe_lut/vivid-warm.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/vivid-warm.cube.rgb.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/model/DocDetectV15.xbin:$(TARGET_COPY_OUT_ODM)/etc/camera/model/DocDetectV15.xbin \
+    vendor/oneplus/aston/proprietary/odm/etc/camera/model/license.lic:$(TARGET_COPY_OUT_ODM)/etc/camera/model/license.lic \
     vendor/oneplus/aston/proprietary/odm/etc/camera/model_fdc.data:$(TARGET_COPY_OUT_ODM)/etc/camera/model_fdc.data \
     vendor/oneplus/aston/proprietary/odm/etc/camera/mtStereoParams.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/mtStereoParams.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/mwStereoParams.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/mwStereoParams.bin \
@@ -763,11 +742,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/selfbokehmodel.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/selfbokehmodel.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/settings_fdc.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/settings_fdc.txt \
     vendor/oneplus/aston/proprietary/odm/etc/camera/settings_fdc_lite.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/settings_fdc_lite.txt \
+    vendor/oneplus/aston/proprietary/odm/etc/camera/singleblur/license_release.license:$(TARGET_COPY_OUT_ODM)/etc/camera/singleblur/license_release.license \
     vendor/oneplus/aston/proprietary/odm/etc/camera/singleblur/personseg.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/singleblur/personseg.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/singleblur/preview_seg.json:$(TARGET_COPY_OUT_ODM)/etc/camera/singleblur/preview_seg.json \
     vendor/oneplus/aston/proprietary/odm/etc/camera/spectrum_test_data_golden:$(TARGET_COPY_OUT_ODM)/etc/camera/spectrum_test_data_golden \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/sr_models.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/sr_models.bin \
-    vendor/oneplus/aston/proprietary/odm/etc/camera/sr_ref_models.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/sr_ref_models.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/stereoParams.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/stereoParams.bin \
     vendor/oneplus/aston/proprietary/odm/etc/camera/sticker/M_SenseME_Action_5.2.12.model:$(TARGET_COPY_OUT_ODM)/etc/camera/sticker/M_SenseME_Action_5.2.12.model \
     vendor/oneplus/aston/proprietary/odm/etc/camera/sticker/material/animoji/data.zip:$(TARGET_COPY_OUT_ODM)/etc/camera/sticker/material/animoji/data.zip \
@@ -798,12 +776,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/camera/tonemap/tonemap_lut_8:$(TARGET_COPY_OUT_ODM)/etc/camera/tonemap/tonemap_lut_8 \
     vendor/oneplus/aston/proprietary/odm/etc/camera/tonemap/tonemap_lut_9:$(TARGET_COPY_OUT_ODM)/etc/camera/tonemap/tonemap_lut_9 \
     vendor/oneplus/aston/proprietary/odm/etc/camera/wide.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide.bin \
+    vendor/oneplus/aston/proprietary/odm/etc/init/init.camera_process.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_process.rc \
     vendor/oneplus/aston/proprietary/odm/etc/init/init.camera_upate.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_upate.rc \
     vendor/oneplus/aston/proprietary/odm/etc/init/init.odm.camera.provider.override.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.odm.camera.provider.override.rc \
     vendor/oneplus/aston/proprietary/odm/etc/init/init.touchDaemon.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.touchDaemon.rc \
-    vendor/oneplus/aston/proprietary/odm/etc/init/occe_create.rc:$(TARGET_COPY_OUT_ODM)/etc/init/occe_create.rc \
     vendor/oneplus/aston/proprietary/odm/etc/init/vendor-oplus-hardware-touch-V2-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor-oplus-hardware-touch-V2-service.rc \
+    vendor/oneplus/aston/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc \
     vendor/oneplus/aston/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
+    vendor/oneplus/aston/proprietary/odm/etc/init/vendor.pixelworks.hardware.feature.irisfeature-service-lazy.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.pixelworks.hardware.feature.irisfeature-service-lazy.rc \
+    vendor/oneplus/aston/proprietary/odm/etc/init/vendor.qti.esepowermanager@1.1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.qti.esepowermanager@1.1-service.rc \
+    vendor/oneplus/aston/proprietary/odm/etc/init/vendor.qti.secure_element@1.2-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.qti.secure_element@1.2-service.rc \
     vendor/oneplus/aston/proprietary/odm/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm14.txt:$(TARGET_COPY_OUT_ODM)/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm14.txt \
     vendor/oneplus/aston/proprietary/odm/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm17.txt:$(TARGET_COPY_OUT_ODM)/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm17.txt \
     vendor/oneplus/aston/proprietary/odm/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm2.txt:$(TARGET_COPY_OUT_ODM)/etc/inparm/iris7_AA551_P_3_A0004_dsc_cmd_mode_panel/inParm2.txt \
@@ -882,25 +864,28 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_7.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_7.txt \
     vendor/oneplus/aston/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_8.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_8.txt \
     vendor/oneplus/aston/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_9.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_9.txt \
+    vendor/oneplus/aston/proprietary/odm/etc/mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/mixer_paths.xml \
+    vendor/oneplus/aston/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/aston_qrd_ois_system.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/aston_qrd_ois_system.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_alsps.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_alsps.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_alsps_hw_tcs3720.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_alsps_hw_tcs3720.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_bmi26x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_bmi26x.json \
-    vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_bmp380.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_bmp380.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_cct_rear.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_cct_rear.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_freefall.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_freefall.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_mmc56x3x.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_oplus_flight_detect.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_oplus_flight_detect.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_oplus_lay.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_oplus_lay.json \
+    vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_oplus_measurement.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_oplus_measurement.json \
+    vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_oplus_rotation_detect.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_oplus_rotation_detect.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_pocket.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_pocket.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/kailua_mtp_smart_prox.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/kailua_mtp_smart_prox.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/config/lux_aod.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lux_aod.json \
     vendor/oneplus/aston/proprietary/odm/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/sensor_config.json \
-    vendor/oneplus/aston/proprietary/odm/etc/wifi/kiwi/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0a \
-    vendor/oneplus/aston/proprietary/odm/etc/wifi/kiwi/bdwlan.b0ie:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0ie \
+    vendor/oneplus/aston/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
     vendor/oneplus/aston/proprietary/odm/etc/wifi/kiwi/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.elf \
     vendor/oneplus/aston/proprietary/odm/etc/wifi/kiwi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/regdb.bin \
-    vendor/oneplus/aston/proprietary/odm/firmware/fastchg/23861/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23861/charging_hyper_mode_config.txt \
+    vendor/oneplus/aston/proprietary/odm/etc/wifi/kiwi/regdb_version:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/regdb_version \
+    vendor/oneplus/aston/proprietary/odm/firmware/fastchg/23801/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23801/charging_hyper_mode_config.txt \
     vendor/oneplus/aston/proprietary/odm/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/bms_heating_config.txt \
     vendor/oneplus/aston/proprietary/odm/firmware/fastchg/charge_time_config.csv:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charge_time_config.csv \
     vendor/oneplus/aston/proprietary/odm/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charging_thermal_config_default.txt \
@@ -937,19 +922,207 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/aston/proprietary/odm/firmware/ufs/SKhynix-HN8T274EJKX130.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T274EJKX130.bin \
     vendor/oneplus/aston/proprietary/odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh:$(TARGET_COPY_OUT_ODM)/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh \
     vendor/oneplus/aston/proprietary/odm/firmware/ufs/ufs_version_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/ufs/ufs_version_config.xml \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/awb_parameter_default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_default.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/awb_parameter_imx355_sunny.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_imx355_sunny.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/awb_parameter_qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_qtech_imx890.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/awb_parameter_shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_shine_ov02b.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/awb_parameter_sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_sunny_s5k3p9.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.sensormodule.qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qtech_imx890.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.sensormodule.shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.shine_ov02b.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.sensormodule.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.sunny_imx355.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.sensormodule.sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.sunny_s5k3p9.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.tuned.imx355_sunny.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.imx355_sunny.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.tuned.qtech_imx890.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.qtech_imx890.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.tuned.shine_ov02b.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.shine_ov02b.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/com.qti.tuned.sunny_s5k3p9.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.sunny_s5k3p9.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreview.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreviewlite.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libaecCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam0.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libaecCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam1.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libaecCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam2.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libaecCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam3.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libafCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam0.bin \
+    vendor/oneplus/aston/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
     vendor/oneplus/aston/proprietary/odm/lib64/camera/revision.txt:$(TARGET_COPY_OUT_ODM)/lib64/camera/revision.txt \
-    vendor/oneplus/aston/proprietary/product/etc/permissions/privapp-permissions-euiccgoogle.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-euiccgoogle.xml \
-    vendor/oneplus/aston/proprietary/vendor/etc/camera/arcsoft_calibration_uw.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_calibration_uw.bin \
-    vendor/oneplus/aston/proprietary/vendor/etc/camera/arcsoft_calibration_wt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_calibration_wt.bin \
-    vendor/oneplus/aston/proprietary/vendor/etc/camera/arcsoft_dc_calibration_t.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_dc_calibration_t.bin \
-    vendor/oneplus/aston/proprietary/vendor/etc/camera/arcsoft_dc_calibration_u.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_dc_calibration_u.bin \
-    vendor/oneplus/aston/proprietary/vendor/etc/camera/arcsoft_dc_calibration_w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_dc_calibration_w.bin \
+    vendor/oneplus/aston/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b00 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b01:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b01 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b02:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b02 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b03:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b03 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b04:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b04 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b05:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b05 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b06:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b06 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b07:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b07 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.b08:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.b08 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_gx.mdt:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_gx.mdt \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b00 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b01:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b01 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b02:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b02 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b03:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b03 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b04:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b04 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b05:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b05 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b06:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b06 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b07:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b07 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.b08:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.b08 \
+    vendor/oneplus/aston/proprietary/odm/vendor/firmware/uff_spi.mdt:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.mdt \
+    vendor/oneplus/aston/proprietary/vendor/etc/Oplus_QC_LTM_SM8550_2022_10_13.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/Oplus_QC_LTM_SM8550_2022_10_13.pfm \
+    vendor/oneplus/aston/proprietary/vendor/etc/card-defs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/card-defs.xml \
     vendor/oneplus/aston/proprietary/vendor/etc/charger_fw_fstab.qti:$(TARGET_COPY_OUT_VENDOR)/etc/charger_fw_fstab.qti \
+    vendor/oneplus/aston/proprietary/vendor/etc/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU660.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU660.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU670.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU670.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU720.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU720.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU7__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU7__.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU820.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU820.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU8__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU8__.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU960.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU960.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/DPU9__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU9__.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml \
     vendor/oneplus/aston/proprietary/vendor/etc/display/qdcm_calib_data_AA551_P_3_A0004_dsc_cmd_mode_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_AA551_P_3_A0004_dsc_cmd_mode_panel.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/eva/facedetection/model3.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facedetection/model3.dat \
+    vendor/oneplus/aston/proprietary/vendor/etc/init/feature_enabler_client.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/feature_enabler_client.rc \
+    vendor/oneplus/aston/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
+    vendor/oneplus/aston/proprietary/vendor/etc/init/qdcmss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qdcmss.rc \
+    vendor/oneplus/aston/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
     vendor/oneplus/aston/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/oneplus/aston/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/oneplus/aston/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
-    vendor/oneplus/aston/proprietary/vendor/etc/ltm_config_AA551_P_3_A0004_dsc_cmd_mode_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ltm_config_AA551_P_3_A0004_dsc_cmd_mode_panel.xml
+    vendor/oneplus/aston/proprietary/vendor/etc/lm/AdaptLaunchFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/AdaptLaunchFeature.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/lm/sPLHFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/sPLHFeature.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/ltm_config_AA551_P_3_A0004_dsc_cmd_mode_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ltm_config_AA551_P_3_A0004_dsc_cmd_mode_panel.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_codecs_kalama.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_kalama.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_codecs_kalama_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_kalama_vendor.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_codecs_performance_kalama.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_kalama.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_codecs_performance_kalama_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_kalama_vendor.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_kalama/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_kalama/video_system_specs.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/media_profiles_kalama.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_kalama.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/perf/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/powerhint.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/pwr/AODPowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/AODPowerOptFeature.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/pwr/PSMPowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/PSMPowerOptFeature.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/pwr/StandbyFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/StandbyFeature.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/chre_dynamic_sensors.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_bu52053nvx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_bu52053nvx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_default_sensors.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_dynamic_sensors.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_dynamic_sensors_template.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_dynamic_sensors_template.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_hdk_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_hdk_ak991x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_hdk_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_hdk_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_hdk_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_hdk_lsm6dsv_1.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_hhg_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_hhg_ak991x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_hhg_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_hhg_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_ak991x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_amd_sw_disabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_amd_sw_disabled.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_amd_sw_enabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_amd_sw_enabled.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_ak991x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_bu52053nvx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_bu52053nvx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_dae.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_dae.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_lps22df_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_lps22df_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_lsm6dsv_1.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_power_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_sht4x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_sht4x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_sx932x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_sx932x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_hdk_tmd2755_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_hdk_tmd2755_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_icm4x6xx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_icp101xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_icp101xx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_navmez_icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_navmez_icm4x6xx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_navmez_rev2_icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_navmez_rev2_icm4x6xx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_rb5p_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_rb5p_power_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_iot_tdkmez_icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_iot_tdkmez_icm4x6xx_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_irq.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_lps22df_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_lps22df_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_lsm6dsv_1.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_mtp_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_mtp_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_mtp_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_mtp_lsm6dsv_1.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_power_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_qrd_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_qrd_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_qrd_tmd2755_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_qrd_tmd2755_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_qsh_ble_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_qsh_ble_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_sht4x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_sht4x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_tmd2755_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_tmd2755_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_vertigo_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_vertigo_ak991x_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_vertigo_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_vertigo_lsm6dsv_0.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/kailua_vertigo_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_vertigo_lsm6dsv_1.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/qsh_ble.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_ble.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/sensors/config/qsh_camera.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera.json \
+    vendor/oneplus/aston/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml \
+    vendor/oneplus/aston/proprietary/vendor/etc/wifi/icm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/icm.conf \
+    vendor/oneplus/aston/proprietary/vendor/etc/wifi/vendor_cmd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_cmd.xml \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b01 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b02 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b03 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b04 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b05 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b06 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b07 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b08 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b09 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b10 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b11 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b12 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b13 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b14 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b15 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b16 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b17 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b18 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b19 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b20 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mdt \
+    vendor/oneplus/aston/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_sqe.fw \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.b00 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.b01 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.b02 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.elf \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.mbn \
+    vendor/oneplus/aston/proprietary/vendor/firmware/a740_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/a740_zap.mdt \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b02 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b03 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b04 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b05 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b06 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b07 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b08 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b09 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b10 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b11 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b12 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b13 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b14 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b15 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b16 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b17 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b18 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b19 \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mbn \
+    vendor/oneplus/aston/proprietary/vendor/firmware/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mdt \
+    vendor/oneplus/aston/proprietary/vendor/firmware/gen70e00_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen70e00_sqe.fw \
+    vendor/oneplus/aston/proprietary/vendor/firmware/gen70e00_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen70e00_zap.mbn \
+    vendor/oneplus/aston/proprietary/vendor/firmware/gmu_gen70200.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gmu_gen70200.bin \
+    vendor/oneplus/aston/proprietary/vendor/firmware/gmu_gen70e00.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gmu_gen70e00.bin \
+    vendor/oneplus/aston/proprietary/vendor/firmware/tof8801_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tof8801_firmware.bin \
+    vendor/oneplus/aston/proprietary/vendor/gpu/kbc/sequence_manifest.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/sequence_manifest.bin \
+    vendor/oneplus/aston/proprietary/vendor/gpu/kbc/unified_kbcs_64.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_64.bin \
+    vendor/oneplus/aston/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin \
+    vendor/oneplus/aston/proprietary/vendor/lib64/camera/arcsoft_calibration_uw.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_calibration_uw.bin \
+    vendor/oneplus/aston/proprietary/vendor/lib64/camera/arcsoft_calibration_wt.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_calibration_wt.bin \
+    vendor/oneplus/aston/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_t.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_t.bin \
+    vendor/oneplus/aston/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_u.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_u.bin \
+    vendor/oneplus/aston/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_w.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_w.bin
 
 PRODUCT_PACKAGES += \
     com.qti.eeprom.gt24p128c2csli_imx766 \
@@ -1058,13 +1231,24 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.policy.mfl \
     com.qualcomm.mcx.policy.xr \
     com.qualcomm.qti.mcx.usecase.extension \
+    audio.primary.kalama \
     camera.qcom \
     com.qti.chi.offline \
     com.qti.chi.override \
+    vendor.qti.esepowermanager@1.1-impl_vendor \
+    libGPMTEEC_vendor \
+    libGPTEE_vendor \
+    libPanelChaplin \
+    libQnnCpu_vendor \
+    libQnnHtp_vendor \
+    libQnnHtpPrepare_vendor \
+    libQnnHtpV73Stub_vendor \
+    libQnnSystem \
     libRGBC \
     libSonyIMX471RmscLibrary \
     libaidenoiser \
     libaidenoiserv2 \
+    libbacklight-calib \
     libbitmlengine \
     libbitmlenginev2 \
     libcamerapostproc \
@@ -1085,22 +1269,50 @@ PRODUCT_PACKAGES += \
     libcamxtintlessalgo \
     libchifeature2 \
     libchilog \
+    libclstc_algorithm_adapter \
+    libclstc_gcp_adapter \
+    libclstc_tm \
     libcom.qti.chinodeutils \
     libcommonchiutils \
+    libcv_common \
+    libcwb_client_vendor \
+    libcwb_qcom \
+    libdigital-dimming \
+    libdisp-aba \
+    libdisplayconfig.qti \
+    libdisplayqos \
+    libdisplayskuutils \
+    libdpps \
+    libesepmconfig \
+    libeva \
+    libeva_util \
+    libfeutils \
+    libgame_enhance \
     libhdr10plus \
+    libhdr_backlight_adapter \
     libhdr_stub \
+    libhdr_tm \
+    libhdrdynamic \
+    libhdrdynamicootf \
+    libhistogram \
     libhme \
     libhwconfigurationutil_vendor \
+    libintervmipc \
     libipebpsstriping \
     libipebpsstriping170 \
     libipebpsstriping480 \
     libisphwsetting \
     libjpege \
+    libkcl \
     libmctfengine_stub \
+    libmemutils \
     libmfGhostDetection \
     libmfec \
     libmidasserviceintf_aidl \
+    libmlremosaicsnapshot \
+    libmm-hdcpmgr \
     libmmcamera_bestats \
+    libmmcamera_cac \
     libmmcamera_lscv35 \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
@@ -1109,25 +1321,135 @@ PRODUCT_PACKAGES += \
     libopencv3a \
     libopestriping \
     libos \
+    libpwirisfeature \
+    libpwirisfeaturehal \
+    libpwirishal \
+    libpwirishalwrapper \
+    libqcodec2_cvpfilter \
+    libqcodec2_streaminteg_filter \
+    libqcodec2_utils \
+    libqdcm-algo \
+    libqdcm-json-mode-parser \
+    libqdcm-mode-parser \
+    libqdutils \
     libqll \
     libqll10 \
     libqllengine \
+    libqnnengine \
+    libqrtrclient \
+    libqseed3 \
     libqsegnet \
     libqshcamera \
+    librcmask \
+    libscveCommon \
+    libscveCommon_stub \
+    libscveObjectSegmentation \
+    libscveObjectSegmentation_stub \
+    libscveObjectTracker \
+    libscveObjectTracker_stub \
+    libsdedrm \
+    libsdm-color \
+    libsdm-colormgr-algo \
+    libsdm-disp-vndapis \
+    libsdmcore \
+    libsdmdal \
+    libsdmextension \
+    libsdmutils \
     libsfeShiftExtrapolation \
     libsn220u_fw \
+    libsnapdragoncolor-manager \
+    libsnapdragoncolor-qdcm \
+    libsplh \
     libswregistrationalgo \
     libsynx \
+    libtestutils \
     libtfestriping \
     libthreadutils \
+    libtinyxml2_1 \
     libubifocus \
     libvideoml \
+    libvmfilexfer \
+    vendor.display.color@1.0 \
+    vendor.display.color@1.1 \
+    vendor.display.color@1.2 \
+    vendor.display.color@1.3 \
+    vendor.display.color@1.4 \
+    vendor.display.color@1.5 \
+    vendor.display.color@1.6 \
+    vendor.display.color@1.7 \
+    vendor.display.postproc@1.0 \
     vendor.oplus.hardware.cameraextension-V1-ndk \
     vendor.oplus.hardware.cammidasservice-V1-ndk_vendor \
     vendor.oplus.hardware.commondcs-V1-ndk_platform \
-    vendor.oplus.hardware.sendextcamcmd-V2-ndk_vendor \
+    vendor.oplus.hardware.cwb@1.0 \
+    vendor.pixelworks.hardware.display@1.0_vendor \
+    vendor.pixelworks.hardware.display@1.1_vendor \
+    vendor.pixelworks.hardware.display@1.2_vendor \
+    vendor.pixelworks.hardware.feature-V1-ndk \
+    vendor.pixelworks.hardware.feature@1.0_vendor \
+    vendor.pixelworks.hardware.feature@1.1_vendor \
+    vendor.qti.esepowermanager@1.0_vendor \
+    vendor.qti.esepowermanager@1.1_vendor \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
+    vendor.qti.hardware.qdutils_disp@1.0 \
+    bm3a68v08s11n29 \
+    bm3a68v08s11n30 \
+    bm3a68v08s11n35 \
+    bm3a68v08s11n36 \
+    bm3a68v08s11n37 \
+    bm3a68v08s11n38 \
+    bm3a68v08s11n39 \
+    bm3a68v08s11n40 \
+    bm3a68v08s11n46 \
+    bm3a68v08s11n47 \
+    bm3a68v08s11n48 \
+    bm3a68v08s11n49 \
+    bm3a68v08s11n52 \
+    bm3a68v08s11n53 \
+    bm3a73v08s11n02 \
+    bm3a73v08s11n03 \
+    bm3a73v08s11n04 \
+    bm3a73v08s11n06 \
+    bm3a73v08s11n07 \
+    bm3a73v08s11n08 \
+    bm3a73v08s11n09 \
+    bm3a73v08s11n12 \
+    bm3a73v08s11n13 \
+    bm3a73v08s11n14 \
+    bm3a73v08s11n15 \
+    bm3a73v08s11n16 \
+    bm3a73v08s11n17 \
+    bm3a73v08s11n18 \
+    bm3a73v08s11n19 \
+    bm3a73v08s11n20 \
+    bm3a73v08s11n21 \
+    bm3a73v08s11n22 \
+    bm3a73v08s11n23 \
+    bm3a73v08s11n24 \
+    bm3a73v08s11n25 \
+    bm3a73v08s11n26 \
+    bm3a73v08s11n27 \
+    bm3a73v08s11n28 \
+    bm3a73v08s11n41 \
+    bm3a73v08s11n42 \
+    bm3a73v08s11n43 \
+    bm3a73v08s11n44 \
+    bm3a73v08s11n45 \
+    bm3a73v08s11n50 \
+    bm3a73v08s11n51 \
+    chre_qsh_shim \
+    libQ6MSFR_manager_skel \
+    libQnnHtpV73Skel_vendor \
+    libevadsp_3_0 \
+    libosie_skel \
+    nearby.napp_header \
+    nearby \
+    libQnnHtp.aiboost \
+    libQnnHtpPrepare.aiboost \
+    libQnnHtpV73Stub.aiboost \
+    libQnnSystem.aiboost \
+    android.hardware.secure_element@1.0-impl \
     com.qti.sensor.imx355 \
     com.qti.sensor.imx890 \
     com.qti.sensor.ov02b \
@@ -1139,6 +1461,8 @@ PRODUCT_PACKAGES += \
     com.oplus.node.sstabrealt \
     com.oplus.node.videoenhance \
     camera.oemlayer \
+    vendor.pixelworks.hardware.display@1.0-impl-1.2-i7 \
+    vendor.qti.esepowermanager@1.1-impl \
     lib2DSlender \
     libAF \
     libAlgoInterface \
@@ -1194,9 +1518,7 @@ PRODUCT_PACKAGES += \
     libVDBayerHDR \
     libVDBlurless \
     libVDExternal \
-    libVDPostureDetection \
     libVDSuperPhotoAPI \
-    libVDUpScale \
     libVideoEnhance \
     libWaterMark \
     libXDocProcessSDK \
@@ -1206,6 +1528,9 @@ PRODUCT_PACKAGES += \
     libaecCustomParamParser \
     libafCustomParamParser \
     libaiboost_qnn_external_delegate_te \
+    libaiboost_qnn_sr \
+    libaiboost_sr \
+    libaiboost_ubwc \
     libaideblur \
     libaisal \
     libaisd \
@@ -1275,9 +1600,10 @@ PRODUCT_PACKAGES += \
     libimgClarityEvaluate \
     libml_util \
     libmpbase \
+    libmsnativefilter \
     libnpu \
     libocce3a \
-    liboplus-uah-client \
+    libolc_vnd \
     liboplusblur_capture_api \
     liboptical_zoom_dc \
     liboptical_zoom_vs \
@@ -1285,17 +1611,30 @@ PRODUCT_PACKAGES += \
     libpdCustomParamParser \
     libpngwrapper \
     libportrait_repair_qnn \
+    libpwirisIoctlWrapper \
+    libpwirisPCS \
+    libpwiriscalibrate \
+    libpwirisfeature_odm \
+    libpwirishalwrapper_odm \
+    libpwirispq \
+    libpwirisservicei7 \
+    libpwirissoft \
+    libpwsoftirisPCS \
     libremosaic_wrapper \
     libremosaiclib_s5k3p9 \
+    libremosaiclib_s5kjn1 \
     librmsclib1 \
     libsaveshaderbin \
-    libsdk_sr_ref \
+    libsdk_sr \
     libsharebuffer \
     libsharebuffer_impl \
+    libsnapdragoncolor-pxlw \
     libsnpe_loader \
     libsnpeml \
+    libssd_det \
     libstface_fd_api \
     libstfd_mobile_api \
+    libtfa98xx \
     libthirdcapability \
     libtrace \
     libtriplecam_optical_zoom_control \
@@ -1309,54 +1648,50 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
     vendor.oplus.hardware.cameraextension-V1-service-impl \
     vendor.oplus.hardware.cammidasservice-V1-ndk \
-    vendor.oplus.hardware.extcamera@1.0 \
+    vendor.oplus.hardware.olc2-V2-ndk \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk \
-    vendor.oplus.hardware.touch-V2-ndk_odm \
-    vendor.oplus.hardware.urcc-V1-ndk \
-    EuiccGoogle \
+    vendor.pixelworks.hardware.display@1.0 \
+    vendor.pixelworks.hardware.display@1.1 \
+    vendor.pixelworks.hardware.display@1.2 \
+    vendor.pixelworks.hardware.feature@1.0 \
+    vendor.pixelworks.hardware.feature@1.1 \
+    vendor.qti.esepowermanager@1.0 \
+    vendor.qti.esepowermanager@1.1 \
+    libQnnHtpV73Skel.aiboost \
+    libaiboostubwc_skel.aiboost \
+    capi_v3_oprec \
+    libSuperRawPost_skel \
+    libaisr_skel \
+    libarc_gk_pt_hvx_skel \
+    libtfadsp_sb4_0_rx \
+    libtfadsp_sb4_0_tx \
+    nlc \
+    nlc_bgth \
     vendor.qti.camera.aon-impl-1.3.xml \
     vendor.qti.camera.postproc-impl.xml \
     vendor.qti.camera.provider.xml \
     manifest_oplus_camera_rfi.xml \
     manifest_oplus_cameraextension_aidl.xml \
     manifest_oplus_cammidasservice_aidl.xml \
+    manifest_oplus_cwb.xml \
+    manifest_oplus_fingerprint_aidl_v2.xml \
     manifest_oplus_sendextcamcmd.xml \
+    manifest_secure_element.xml \
     manifest_touch_aidl.xml \
+    vendor.pixelworks.hardware.display@1.2.xml \
+    vendor.pixelworks.hardware.feature.irisfeature-service.xml \
+    feature_enabler_client \
+    vendor.display.color@1.0-service \
     vendor.qti.camera.provider-service_64 \
+    vendor.qti.hardware.display.composer-service \
+    ppd \
+    qdcmss \
     vendor-oplus-hardware-touch-V2-service \
+    vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff \
     vendor.oplus.hardware.cammidasservice-V1-service \
-    occe_create \
+    vendor.pixelworks.hardware.feature.irisfeature-service \
+    vendor.qti.esepowermanager@1.1-service \
+    vendor.qti.secure_element@1.2-service \
+    irisConfig \
     touchDaemon
-
-PRODUCT_PACKAGES += \
-    odm_lib64_camera_awb_parameter_default_bin \
-    odm_lib64_camera_awb_parameter_imx355_sunny_bin \
-    odm_lib64_camera_awb_parameter_qtech_imx890_bin \
-    odm_lib64_camera_awb_parameter_shine_ov02b_bin \
-    odm_lib64_camera_awb_parameter_sunny_s5k3p9_bin \
-    odm_lib64_camera_com_qti_sensormodule_qtech_imx890_bin \
-    odm_lib64_camera_com_qti_sensormodule_shine_ov02b_bin \
-    odm_lib64_camera_com_qti_sensormodule_sunny_imx355_bin \
-    odm_lib64_camera_com_qti_sensormodule_sunny_s5k3p9_bin \
-    odm_lib64_camera_com_qti_tuned_imx355_sunny_bin \
-    odm_lib64_camera_com_qti_tuned_qtech_imx890_bin \
-    odm_lib64_camera_com_qti_tuned_shine_ov02b_bin \
-    odm_lib64_camera_com_qti_tuned_sunny_s5k3p9_bin \
-    odm_lib64_camera_fdconfigpreview_bin \
-    odm_lib64_camera_fdconfigpreviewlite_bin \
-    odm_lib64_camera_fdconfigvideo_bin \
-    odm_lib64_camera_fdconfigvideolite_bin \
-    odm_lib64_camera_libaecCustomParam_Cam0_bin \
-    odm_lib64_camera_libaecCustomParam_Cam1_bin \
-    odm_lib64_camera_libaecCustomParam_Cam2_bin \
-    odm_lib64_camera_libaecCustomParam_Cam3_bin \
-    odm_lib64_camera_libafCustomParam_Cam0_bin \
-    odm_lib64_camera_libpdCustomParam_Cam0_bin \
-    odm_lib64_sr_models_bin \
-    odm_lib64_sr_ref_models_bin \
-    vendor_lib64_camera_arcsoft_calibration_uw_bin \
-    vendor_lib64_camera_arcsoft_calibration_wt_bin \
-    vendor_lib64_camera_arcsoft_dc_calibration_t_bin \
-    vendor_lib64_camera_arcsoft_dc_calibration_u_bin \
-    vendor_lib64_camera_arcsoft_dc_calibration_w_bin
